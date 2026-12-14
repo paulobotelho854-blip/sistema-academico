@@ -1,20 +1,18 @@
-if (sessionStorage.getItem("login") !== "ok") {
-    location.href = "index.html";
-}
-
-formCadastro.onsubmit = function(e) {
+document.getElementById("formCadastro").addEventListener("submit", function(e) {
     e.preventDefault();
 
     let alunos = JSON.parse(localStorage.getItem("alunos")) || [];
 
-    alunos.push({
-        nome: nome.value,
-        ra: ra.value,
-        curso: curso.value
-    });
+    let aluno = {
+        nome: document.getElementById("nome").value,
+        ra: document.getElementById("ra").value,
+        curso: document.getElementById("curso").value
+    };
+
+    alunos.push(aluno);
 
     localStorage.setItem("alunos", JSON.stringify(alunos));
 
-    alert("Aluno cadastrado!");
-    formCadastro.reset();
-};
+    alert("Aluno cadastrado com sucesso!");
+    window.location.href = "listagem.html";
+});
