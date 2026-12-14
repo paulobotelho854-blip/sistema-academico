@@ -1,32 +1,49 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Listagem</title>
+    <title>Alunos Cadastrados</title>
     <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
+
+    <nav class="sidebar">
+        <h2>SysDev</h2>
+        <div class="menu">
+            <a href="dashboard.html">Início</a>
+            <a href="cadastro.html">Cadastrar</a>
+            <a href="listagem.html">Alunos</a>
+            <a href="sobre.html">Sobre</a>
+        </div>
+    </nav>
+
     <main class="conteudo">
-        <h1>Alunos Cadastrados</h1>
+        <div class="card">
+            <h1>Alunos Cadastrados</h1>
 
-        
-<table>
-    <tr>
-        <th>Nome</th>
-        <th>RA</th>
-        <th>Curso</th>
-    </tr>
-    <tbody id="lista"></tbody>
-</table>
+            <table>
+                <tr>
+                    <th>Nome</th>
+                    <th>RA</th>
+                    <th>Curso</th>
+                </tr>
+                <tbody id="lista"></tbody>
+            </table>
 
+            <button onclick="location.href='cadastro.html'">
+                Cadastrar aluno
+            </button>
 
-        <a href="cadastro.html">Cadastrar aluno</a>
-        
-<button onclick="location.href='dashboard.html'">
-    Voltar ao início
-</button>
-
+            <button onclick="location.href='dashboard.html'">
+                Voltar ao início
+            </button>
+        </div>
     </main>
+
+    <footer>
+        SysDev - Sistema Acadêmico
+    </footer>
 
     <script src="listagem.js"></script>
 </body>
