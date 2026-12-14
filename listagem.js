@@ -1,10 +1,10 @@
-if (sessionStorage.getItem("login") !== "ok") {
-    location.href = "index.html";
-}
 
 let alunos = JSON.parse(localStorage.getItem("alunos")) || [];
+let lista = document.getElementById("lista");
 
-alunos.forEach(aluno => {
+lista.innerHTML = "";
+
+alunos.forEach(function(aluno) {
     lista.innerHTML += `
         <tr>
             <td>${aluno.nome}</td>
