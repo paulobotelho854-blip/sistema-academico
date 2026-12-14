@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -6,23 +7,41 @@
     <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
+
+    <nav class="sidebar">
+        <h2>SysDev</h2>
+        <div class="menu">
+            <a href="dashboard.html">Início</a>
+            <a href="cadastro.html">Cadastrar</a>
+            <a href="listagem.html">Alunos</a>
+            <a href="sobre.html">Sobre</a>
+        </div>
+    </nav>
+
     <main class="conteudo">
-        <h1>Cadastrar Aluno</h1>
+        <div class="card">
+            <h1>Cadastrar Aluno</h1>
 
-        <form id="formCadastro">
-            <input id="nome" placeholder="Nome" required>
-            <input id="ra" placeholder="RA" required>
-            <input id="curso" placeholder="Curso" required>
-            <button>Cadastrar</button>
-        </form>
+            <form id="formCadastro">
+                <input id="nome" placeholder="Nome" required>
+                <input id="ra" placeholder="RA" required>
+                <input id="curso" placeholder="Curso" required>
+                <button>Cadastrar</button>
+            </form>
 
-        <a href="listagem.html">Ver alunos</a>
-        
-<button onclick="location.href='dashboard.html'">
-    Voltar ao início
-</button>
+            <button onclick="location.href='listagem.html'">
+                Ver alunos
+            </button>
 
+            <button onclick="location.href='dashboard.html'">
+                Voltar ao início
+            </button>
+        </div>
     </main>
+
+    <footer>
+        SysDev - Sistema Acadêmico
+    </footer>
 
     <script src="cadastro.js"></script>
 </body>
